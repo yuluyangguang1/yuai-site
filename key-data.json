@@ -273,33 +273,6 @@
       "source": null
     },
     {
-      "id": "github-models",
-      "url": "https://github.com/marketplace/models",
-      "type": "limited",
-      "region": "global",
-      "name": {
-        "zh": "GitHub Models",
-        "en": "GitHub Models"
-      },
-      "quota": {
-        "zh": "退役中，推理端点已返回 410",
-        "en": "retiring — inference endpoint returns 410"
-      },
-      "models": {
-        "zh": "gpt · llama · deepseek · phi",
-        "en": "gpt · llama · deepseek · phi"
-      },
-      "note": {
-        "zh": "官方已启动退役（推理端点返回 410 retirement_brownout），随时可能彻底停用，新项目不要依赖它。",
-        "en": "Retirement is underway (inference endpoint returns 410 retirement_brownout) and it may stop working at any time — do not build new projects on it."
-      },
-      "addedAt": "2026-08-30",
-      "lastVerified": "2026-09-24",
-      "failures": 3,
-      "status": "expired",
-      "source": null
-    },
-    {
       "id": "cloudflare",
       "url": "https://developers.cloudflare.com/workers-ai/",
       "type": "permanent",
