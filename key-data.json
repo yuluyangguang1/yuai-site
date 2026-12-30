@@ -1162,6 +1162,60 @@
       "failures": 0,
       "status": "active",
       "source": "https://github.com/panxunying/ai-coding-welfare"
+    },
+    {
+      "id": "omniai",
+      "url": "https://sub.omniai.cc/register?aff=a7cd6e85c141",
+      "type": "limited",
+      "region": "cn",
+      "name": {
+        "zh": "OmniAI 公益站",
+        "en": "OmniAI"
+      },
+      "quota": {
+        "zh": "公益站 · 邀请注册约 800 站内刀",
+        "en": "Charity relay · ~800 credits via invite signup"
+      },
+      "models": {
+        "zh": "GPT-6 系列 · Codex 可用",
+        "en": "GPT-6 series · works with Codex"
+      },
+      "note": {
+        "zh": "额度为 AI Coding 福利站合集口径（2026-12-30），未实测，公益站随时拉闸。⚠ 公益站数据安全：站方会保存对话、可能用于评估或训练并分享给第三方。严禁发送公司代码、客户资料、密钥与敏感信息，只适合个人非敏感项目；生产与公司项目请用官方 API。",
+        "en": "Quota per AI Coding welfare list (2026-12-30), unverified; charity relays can shut down anytime. ⚠ Data-safety warning: charity relays may log conversations and use or share them for evaluation/training. Never send company code, client data, keys or secrets; personal non-sensitive projects only. Use official APIs for production/company work."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": "https://github.com/panxunying/ai-coding-welfare"
+    },
+    {
+      "id": "xingchi",
+      "url": "https://xingchiapi.com/register?aff=QTJJWCTNSY9Y",
+      "type": "limited",
+      "region": "cn",
+      "name": {
+        "zh": "星驰 API 公益站",
+        "en": "Xingchi API"
+      },
+      "quota": {
+        "zh": "公益站 · 邀请注册额度见站内（合集口径约 $1000）",
+        "en": "Charity relay · invite credit per site (~$1000 per welfare list)"
+      },
+      "models": {
+        "zh": "GPT-6 系列 · Codex 可用",
+        "en": "GPT-6 series · works with Codex"
+      },
+      "note": {
+        "zh": "Telegram 群 https://t.me/+O_kXjfrUrZk3NTZh 。额度为 AI Coding 福利站合集口径（2026-12-30），未实测，公益站随时拉闸。⚠ 公益站数据安全：站方会保存对话、可能用于评估或训练并分享给第三方。严禁发送公司代码、客户资料、密钥与敏感信息，只适合个人非敏感项目；生产与公司项目请用官方 API。",
+        "en": "Telegram group https://t.me/+O_kXjfrUrZk3NTZh . Quota per AI Coding welfare list (2026-12-30), unverified; charity relays can shut down anytime. ⚠ Data-safety warning: charity relays may log conversations and use or share them for evaluation/training. Never send company code, client data, keys or secrets; personal non-sensitive projects only. Use official APIs for production/company work."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": "https://github.com/panxunying/ai-coding-welfare"
     }
   ]
 }
