@@ -62,6 +62,11 @@
     .f-row{grid-template-columns:1fr}
   }
 
+  /* 公益站数据安全提示 */
+  .safety-note{border:1px solid rgb(var(--accent-base)/.55);border-left:3px solid var(--accent);padding:16px 20px;margin:0 0 24px;background:rgb(var(--accent-base)/.06)}
+  .safety-note h3{margin:0 0 8px;font-family:var(--serif);font-size:1.05rem;color:var(--accent)}
+  .safety-note p{margin:0;font-size:.92rem;color:var(--mid);opacity:.85;line-height:1.8}
+
   /* 筛选 */
   .filters{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
   .chip{
@@ -146,7 +151,7 @@
       <span class="en">Every free AI model tier and promo, in one place. No credit card required.</span>
     </p>
     <div class="stat-row fade-up d3" id="statRow">
-      <span class="zh">收录 37 家（2 家疑似过期）</span><span class="en">37 platforms (2 stale)</span>
+      <span class="zh">收录 43 家（2 家疑似过期）</span><span class="en">43 platforms (2 stale)</span>
       <span class="zh">长期免费 17 家</span><span class="en">17 permanent tiers</span>
       <span>每日核对 · updated daily</span>
     </div>
@@ -171,6 +176,11 @@
   <section class="section" id="offers">
     <div class="section-head">
       <h2><span class="zh">在跑的活动</span><span class="en">Live free offers</span></h2>
+    </div>
+
+    <div class="safety-note" role="note">
+      <h3><span class="zh">⚠ 公益站数据安全提示</span><span class="en">⚠ Charity-relay data-safety warning</span></h3>
+      <p><span class="zh">本站收录的公益站（贾维斯、AnyRouter、AgentRouter、KEY RUO、OpenMinds、12ZX 等）免费可用 Codex，但免费的代价是数据：站方会记录你的对话，可能用于评估、训练或分享给第三方，且随时可能拉闸。严禁发送公司代码、客户资料、密钥与敏感信息，只适合个人非敏感项目；生产与公司项目请用官方 API。</span><span class="en">Charity relays listed here (Jarvis, AnyRouter, AgentRouter, KEY RUO, OpenMinds, 12ZX, etc.) work with Codex for free, but you pay with data: operators may log conversations and use or share them for evaluation/training, and can shut down anytime. Never send company code, client data, keys or secrets; personal non-sensitive projects only. Use official APIs for production/company work.</span></p>
     </div>
 
     <!-- 静态兜底:fetch key-data.json 失败时展示。内容由 key-data.json 同步生成, 勿手改。 -->
