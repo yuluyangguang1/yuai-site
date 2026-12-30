@@ -273,33 +273,6 @@
       "source": null
     },
     {
-      "id": "github-models",
-      "url": "https://github.com/marketplace/models",
-      "type": "limited",
-      "region": "global",
-      "name": {
-        "zh": "GitHub Models",
-        "en": "GitHub Models"
-      },
-      "quota": {
-        "zh": "退役中，推理端点已返回 410",
-        "en": "retiring — inference endpoint returns 410"
-      },
-      "models": {
-        "zh": "gpt · llama · deepseek · phi",
-        "en": "gpt · llama · deepseek · phi"
-      },
-      "note": {
-        "zh": "官方已启动退役（推理端点返回 410 retirement_brownout），随时可能彻底停用，新项目不要依赖它。",
-        "en": "Retirement is underway (inference endpoint returns 410 retirement_brownout) and it may stop working at any time — do not build new projects on it."
-      },
-      "addedAt": "2026-08-30",
-      "lastVerified": "2026-09-24",
-      "failures": 3,
-      "status": "expired",
-      "source": null
-    },
-    {
       "id": "cloudflare",
       "url": "https://developers.cloudflare.com/workers-ai/",
       "type": "permanent",
@@ -973,6 +946,276 @@
       "failures": 0,
       "status": "active",
       "source": "manual"
+    },
+    {
+      "id": "scaledown",
+      "url": "https://scaledown.ai",
+      "type": "limited",
+      "region": "global",
+      "name": {
+        "zh": "ScaleDown",
+        "en": "ScaleDown"
+      },
+      "quota": {
+        "zh": "新用户 5000 万 Token 起步，免绑卡",
+        "en": "50M tokens to start for new users, no card"
+      },
+      "models": {
+        "zh": "约束解码 SLM · 工具调用",
+        "en": "constrained-decoding SLM · tool calling"
+      },
+      "note": {
+        "zh": "起步额度用完后 $0.05/1M，官方未公布截止；适合结构化输出与工具调用场景。",
+        "en": "After the starter grant, $0.05/1M; no announced end date. Built for structured output and tool calling."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": null
+    },
+    {
+      "id": "keenable",
+      "url": "https://keenable.ai",
+      "type": "permanent",
+      "region": "global",
+      "name": {
+        "zh": "Keenable",
+        "en": "Keenable"
+      },
+      "quota": {
+        "zh": "每月 10 万次免费额度，免绑卡",
+        "en": "100k free calls/month, no card"
+      },
+      "models": {
+        "zh": "网页搜索 · 网页抓取 API",
+        "en": "web search · page fetch API"
+      },
+      "note": {
+        "zh": "给 Agent 用的搜索与抓取 API，MCP 接入；超出免费额度后按次计费。",
+        "en": "Search and fetch API for agents with MCP support; pay-per-call beyond the free quota."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": null
+    },
+    {
+      "id": "jarvis",
+      "url": "https://jarvisai.to/register?aff=7L252CEMA84C",
+      "type": "limited",
+      "region": "cn",
+      "name": {
+        "zh": "贾维斯 Jarvis",
+        "en": "Jarvis"
+      },
+      "quota": {
+        "zh": "公益站 · 首签约 $300 站内额度，每日签到约 $300",
+        "en": "Charity relay · ~$300 signup/check-in credit, ~$300/day check-in"
+      },
+      "models": {
+        "zh": "gpt-6.1-sol · gpt-6.3-astra · Codex Responses",
+        "en": "gpt-6.1-sol · gpt-6.3-astra · Codex Responses"
+      },
+      "note": {
+        "zh": "额度为 AI Coding 福利站合集口径（2026-12-30），未实测，公益站随时拉闸。⚠ 公益站数据安全：站方会保存对话、可能用于评估或训练并分享给第三方。严禁发送公司代码、客户资料、密钥与敏感信息，只适合个人非敏感项目；生产与公司项目请用官方 API。",
+        "en": "Quota per AI Coding welfare list (2026-12-30), unverified; charity relays can shut down anytime. ⚠ Data-safety warning: charity relays may log conversations and use or share them for evaluation/training. Never send company code, client data, keys or secrets; personal non-sensitive projects only. Use official APIs for production/company work."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": "https://github.com/panxunying/ai-coding-welfare"
+    },
+    {
+      "id": "anyrouter",
+      "url": "https://anyrouter.top/register",
+      "type": "limited",
+      "region": "global",
+      "name": {
+        "zh": "AnyRouter 公益站",
+        "en": "AnyRouter"
+      },
+      "quota": {
+        "zh": "公益站 · 注册 $75 + 首签 $25，每日 $25（需 2 级 LinuxDO 账号）",
+        "en": "Charity relay · $75 signup + $25 first check-in, $25/day (LinuxDO L2 required)"
+      },
+      "models": {
+        "zh": "OpenAI + Anthropic 协议 · Codex 可用",
+        "en": "OpenAI + Anthropic 协议 · Codex 可用"
+      },
+      "note": {
+        "zh": "额度为 AI Coding 福利站合集口径（2026-12-30），未实测，公益站随时拉闸。⚠ 公益站数据安全：站方会保存对话、可能用于评估或训练并分享给第三方。严禁发送公司代码、客户资料、密钥与敏感信息，只适合个人非敏感项目；生产与公司项目请用官方 API。",
+        "en": "Quota per AI Coding welfare list (2026-12-30), unverified; charity relays can shut down anytime. ⚠ Data-safety warning: charity relays may log conversations and use or share them for evaluation/training. Never send company code, client data, keys or secrets; personal non-sensitive projects only. Use official APIs for production/company work."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": "https://github.com/panxunying/ai-coding-welfare"
+    },
+    {
+      "id": "agentrouter",
+      "url": "https://agentrouter.org/register",
+      "type": "limited",
+      "region": "global",
+      "name": {
+        "zh": "AgentRouter 公益站",
+        "en": "AgentRouter"
+      },
+      "quota": {
+        "zh": "公益站 · 注册 $100 + 首签 $25，每日 $25（需满 1 年 GitHub 账号）",
+        "en": "Charity relay · $100 signup + $25 first check-in, $25/day (1-year GitHub account required)"
+      },
+      "models": {
+        "zh": "OpenAI + Anthropic 协议 · Codex 可用",
+        "en": "OpenAI + Anthropic 协议 · Codex 可用"
+      },
+      "note": {
+        "zh": "额度为 AI Coding 福利站合集口径（2026-12-30），未实测，公益站随时拉闸。⚠ 公益站数据安全：站方会保存对话、可能用于评估或训练并分享给第三方。严禁发送公司代码、客户资料、密钥与敏感信息，只适合个人非敏感项目；生产与公司项目请用官方 API。",
+        "en": "Quota per AI Coding welfare list (2026-12-30), unverified; charity relays can shut down anytime. ⚠ Data-safety warning: charity relays may log conversations and use or share them for evaluation/training. Never send company code, client data, keys or secrets; personal non-sensitive projects only. Use official APIs for production/company work."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": "https://github.com/panxunying/ai-coding-welfare"
+    },
+    {
+      "id": "keyruo",
+      "url": "https://t.me/+O_kXjfrUrZk3NTZh",
+      "type": "limited",
+      "region": "cn",
+      "name": {
+        "zh": "KEY RUO 公益站",
+        "en": "KEY RUO"
+      },
+      "quota": {
+        "zh": "公益站 · 约 200 积分起步，每日签到 100 积分",
+        "en": "Charity relay · ~200 points to start, 100 points/day check-in"
+      },
+      "models": {
+        "zh": "OpenAI + Anthropic 协议 · Codex 可用",
+        "en": "OpenAI + Anthropic 协议 · Codex 可用"
+      },
+      "note": {
+        "zh": "经站主 Telegram 群加入（官网 keyruo.com）。额度为 AI Coding 福利站合集口径（2026-12-30），未实测，公益站随时拉闸。⚠ 公益站数据安全：站方会保存对话、可能用于评估或训练并分享给第三方。严禁发送公司代码、客户资料、密钥与敏感信息，只适合个人非敏感项目；生产与公司项目请用官方 API。",
+        "en": "Join via the owner Telegram group (official site keyruo.com). Quota per AI Coding welfare list (2026-12-30), unverified; charity relays can shut down anytime. ⚠ Data-safety warning: charity relays may log conversations and use or share them for evaluation/training. Never send company code, client data, keys or secrets; personal non-sensitive projects only. Use official APIs for production/company work."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": "https://github.com/panxunying/ai-coding-welfare"
+    },
+    {
+      "id": "openminds",
+      "url": "https://openminds.one/register",
+      "type": "limited",
+      "region": "global",
+      "name": {
+        "zh": "OpenMinds 公益站",
+        "en": "OpenMinds"
+      },
+      "quota": {
+        "zh": "公益站 · 每日额度池 200 站内刀，每天重置不累积",
+        "en": "Charity relay · 200 credits/day pool, resets daily"
+      },
+      "models": {
+        "zh": "gpt-6.1-sol · gpt-6-astra · Codex CLI",
+        "en": "gpt-6.1-sol · gpt-6-astra · Codex CLI"
+      },
+      "note": {
+        "zh": "额度为 AI Coding 福利站合集口径（2026-12-30），未实测，公益站随时拉闸。⚠ 公益站数据安全：站方会保存对话、可能用于评估或训练并分享给第三方。严禁发送公司代码、客户资料、密钥与敏感信息，只适合个人非敏感项目；生产与公司项目请用官方 API。",
+        "en": "Quota per AI Coding welfare list (2026-12-30), unverified; charity relays can shut down anytime. ⚠ Data-safety warning: charity relays may log conversations and use or share them for evaluation/training. Never send company code, client data, keys or secrets; personal non-sensitive projects only. Use official APIs for production/company work."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": "https://github.com/panxunying/ai-coding-welfare"
+    },
+    {
+      "id": "12zx",
+      "url": "https://www.12zx.net/auth?mode=register",
+      "type": "limited",
+      "region": "cn",
+      "name": {
+        "zh": "12ZX 公益站",
+        "en": "12ZX"
+      },
+      "quota": {
+        "zh": "公益站 · 约 400 站内刀起步，每日约 100 站内刀",
+        "en": "Charity relay · ~400 credits to start, ~100/day"
+      },
+      "models": {
+        "zh": "GPT-6.3-Astra · Codex · 仅 /v1/responses",
+        "en": "GPT-6.3-Astra · Codex · 仅 /v1/responses"
+      },
+      "note": {
+        "zh": "额度为 AI Coding 福利站合集口径（2026-12-30），未实测，公益站随时拉闸。⚠ 公益站数据安全：站方会保存对话、可能用于评估或训练并分享给第三方。严禁发送公司代码、客户资料、密钥与敏感信息，只适合个人非敏感项目；生产与公司项目请用官方 API。",
+        "en": "Quota per AI Coding welfare list (2026-12-30), unverified; charity relays can shut down anytime. ⚠ Data-safety warning: charity relays may log conversations and use or share them for evaluation/training. Never send company code, client data, keys or secrets; personal non-sensitive projects only. Use official APIs for production/company work."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": "https://github.com/panxunying/ai-coding-welfare"
+    },
+    {
+      "id": "omniai",
+      "url": "https://sub.omniai.cc/register?aff=a7cd6e85c141",
+      "type": "limited",
+      "region": "cn",
+      "name": {
+        "zh": "OmniAI 公益站",
+        "en": "OmniAI"
+      },
+      "quota": {
+        "zh": "公益站 · 邀请注册约 800 站内刀",
+        "en": "Charity relay · ~800 credits via invite signup"
+      },
+      "models": {
+        "zh": "GPT-6 系列 · Codex 可用",
+        "en": "GPT-6 series · works with Codex"
+      },
+      "note": {
+        "zh": "额度为 AI Coding 福利站合集口径（2026-12-30），未实测，公益站随时拉闸。⚠ 公益站数据安全：站方会保存对话、可能用于评估或训练并分享给第三方。严禁发送公司代码、客户资料、密钥与敏感信息，只适合个人非敏感项目；生产与公司项目请用官方 API。",
+        "en": "Quota per AI Coding welfare list (2026-12-30), unverified; charity relays can shut down anytime. ⚠ Data-safety warning: charity relays may log conversations and use or share them for evaluation/training. Never send company code, client data, keys or secrets; personal non-sensitive projects only. Use official APIs for production/company work."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": "https://github.com/panxunying/ai-coding-welfare"
+    },
+    {
+      "id": "xingchi",
+      "url": "https://xingchiapi.com/register?aff=QTJJWCTNSY9Y",
+      "type": "limited",
+      "region": "cn",
+      "name": {
+        "zh": "星驰 API 公益站",
+        "en": "Xingchi API"
+      },
+      "quota": {
+        "zh": "公益站 · 邀请注册额度见站内（合集口径约 $1000）",
+        "en": "Charity relay · invite credit per site (~$1000 per welfare list)"
+      },
+      "models": {
+        "zh": "GPT-6 系列 · Codex 可用",
+        "en": "GPT-6 series · works with Codex"
+      },
+      "note": {
+        "zh": "Telegram 群 https://t.me/+O_kXjfrUrZk3NTZh 。额度为 AI Coding 福利站合集口径（2026-12-30），未实测，公益站随时拉闸。⚠ 公益站数据安全：站方会保存对话、可能用于评估或训练并分享给第三方。严禁发送公司代码、客户资料、密钥与敏感信息，只适合个人非敏感项目；生产与公司项目请用官方 API。",
+        "en": "Telegram group https://t.me/+O_kXjfrUrZk3NTZh . Quota per AI Coding welfare list (2026-12-30), unverified; charity relays can shut down anytime. ⚠ Data-safety warning: charity relays may log conversations and use or share them for evaluation/training. Never send company code, client data, keys or secrets; personal non-sensitive projects only. Use official APIs for production/company work."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": "https://github.com/panxunying/ai-coding-welfare"
     }
   ]
 }
