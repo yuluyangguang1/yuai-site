@@ -946,6 +946,60 @@
       "failures": 0,
       "status": "active",
       "source": "manual"
+    },
+    {
+      "id": "scaledown",
+      "url": "https://scaledown.ai",
+      "type": "limited",
+      "region": "global",
+      "name": {
+        "zh": "ScaleDown",
+        "en": "ScaleDown"
+      },
+      "quota": {
+        "zh": "新用户 5000 万 Token 起步，免绑卡",
+        "en": "50M tokens to start for new users, no card"
+      },
+      "models": {
+        "zh": "约束解码 SLM · 工具调用",
+        "en": "constrained-decoding SLM · tool calling"
+      },
+      "note": {
+        "zh": "起步额度用完后 $0.05/1M，官方未公布截止；适合结构化输出与工具调用场景。",
+        "en": "After the starter grant, $0.05/1M; no announced end date. Built for structured output and tool calling."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": null
+    },
+    {
+      "id": "keenable",
+      "url": "https://keenable.ai",
+      "type": "permanent",
+      "region": "global",
+      "name": {
+        "zh": "Keenable",
+        "en": "Keenable"
+      },
+      "quota": {
+        "zh": "每月 10 万次免费额度，免绑卡",
+        "en": "100k free calls/month, no card"
+      },
+      "models": {
+        "zh": "网页搜索 · 网页抓取 API",
+        "en": "web search · page fetch API"
+      },
+      "note": {
+        "zh": "给 Agent 用的搜索与抓取 API，MCP 接入；超出免费额度后按次计费。",
+        "en": "Search and fetch API for agents with MCP support; pay-per-call beyond the free quota."
+      },
+      "addedAt": "2026-12-30",
+      "lastVerified": "2026-12-30",
+      "failures": 0,
+      "status": "active",
+      "source": null
     }
   ]
 }
